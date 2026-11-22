@@ -312,7 +312,7 @@ GameObject:
   - component: {fileID: 1416406826}
   - component: {fileID: 1416406825}
   m_Layer: 0
-  m_Name: ' '
+  m_Name: Partical System
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
