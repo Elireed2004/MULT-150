@@ -25,7 +25,7 @@ public class NewcontrolsLamp: MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.S))
         {
-            animator.SetTrigger("Spin");
+            animator.SetTrigger("Rotation");
         }
 
         if (Input.GetKeyDown(KeyCode.D))
