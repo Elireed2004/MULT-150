@@ -6,30 +6,14 @@ public class AnimationControl : MonoBehaviour
 
     private Animator anim;
 
-    private void Start()
+    void Start()
     {
+        // Get a reference to the animator
         anim = GetComponent<Animator>();
     }
-
-    private void Update()
+    void Update()
     {
-        float verticalInput = Input.GetAxis("Vertical");
-        float horizontalInput = Input.GetAxis("Horizontal");
-
-        Vector3 movement = new Vector3(horizontalInput, 0f, verticalInput);
-
-        if (movement.magnitude > 1f)
-        {
-            movement.Normalize();
-        }
-
-        transform.Translate(moveSpeed * Time.deltaTime * movement, Space.World);
-
-        if (anim != null)
-        {
-            anim.SetFloat("Speed", verticalInput);
-            anim.SetFloat("Direction", horizontalInput);
-        }
+        anim.SetFloat("Speed", Input.GetAxis("Vertical"));
+        anim.SetFloat("Direction", Input.GetAxis("Horizontal"));
     }
 }
-            
