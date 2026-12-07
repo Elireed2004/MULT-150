@@ -21,7 +21,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: b39683cd747ef5640a9ff0d931b81f69, type: 2}
     - target: {fileID: 2768754936566019661, guid: 4f04d08342262a0458ca212fc1198efe, type: 3}
       propertyPath: m_Name
-      value: Obstical1
+      value: Obstical1 Variant
       objectReference: {fileID: 0}
     - target: {fileID: 3686280900526700880, guid: 4f04d08342262a0458ca212fc1198efe, type: 3}
       propertyPath: m_RootOrder
@@ -152,3 +152,18 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+--- !u!114 &-6193318714743285593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 788856841785318862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0529468e50196b44ca923c7a1b82d05a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  manager: {fileID: 0}
+  moveSpeed: 20
+  timeAmount: 5
