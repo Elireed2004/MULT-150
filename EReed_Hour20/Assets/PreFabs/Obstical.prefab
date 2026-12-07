@@ -192,4 +192,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   manager: {fileID: 0}
   moveSpeed: 20
-  timeAmount: -0.5
+  timeAmount: 1.5
