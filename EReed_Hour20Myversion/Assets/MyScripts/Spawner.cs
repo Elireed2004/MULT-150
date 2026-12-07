@@ -26,11 +26,25 @@ public class Spawner : MonoBehaviour
             GameObject temp;
 
             if (spawnPowerup)
-                temp = Instantiate(powerupPrefab) as GameObject;
+            {
+                if (powerupPrefab == null)
+                {
+                    Debug.LogError("Powerup Prefab is not assigned.");
+                    return;
+                }
+
+                temp = Instantiate(powerupPrefab);
+            }
             else
             {
+                if (obstaclePrefabs == null || obstaclePrefabs.Length == 0)
+                {
+                    Debug.LogError("No obstacle prefabs are assigned.");
+                    return;
+                }
+
                 int obstacleIndex = Random.Range(0, obstaclePrefabs.Length);
-                temp = Instantiate(obstaclePrefabs[obstacleIndex]) as GameObject;
+                temp = Instantiate(obstaclePrefabs[obstacleIndex]);
             }
 
             Vector3 position = temp.transform.position;
@@ -38,6 +52,14 @@ public class Spawner : MonoBehaviour
             temp.transform.position = position;
 
             Collidable col = temp.GetComponent<Collidable>();
+
+            if (col == null)
+            {
+                Debug.LogError("The spawned prefab does not have a Collidable component.");
+                Destroy(temp);
+                return;
+            }
+
             col.manager = manager;
 
             elapsedTime = 0;

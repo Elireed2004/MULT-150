@@ -432,10 +432,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   powerupPrefab: {fileID: 2672144887395028503, guid: 3b3c47fbdb263d44bb38c87b00b764f5, type: 3}
   obstaclePrefabs:
-  - {fileID: 788856841785318862, guid: 2f129b8793845984fb85b51da982c1ae, type: 3}
-  - {fileID: 2028131257720716644, guid: 0ec8d717d0d65fe4a920d0b3b0128968, type: 3}
-  - {fileID: 3963906972470973179, guid: 650ab46f1c378504da2a40b0613caa05, type: 3}
-  spawnCycle: 0.5
+  - {fileID: 7925405929558476542, guid: 2101074355aeabc448b103c58a5cca78, type: 3}
+  spawnCycle: 1
 --- !u!114 &386911288
 MonoBehaviour:
   m_ObjectHideFlags: 0

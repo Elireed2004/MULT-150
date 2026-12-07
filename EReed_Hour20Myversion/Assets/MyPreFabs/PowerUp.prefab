@@ -4972,3 +4972,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0529468e50196b44ca923c7a1b82d05a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  manager: {fileID: 0}
+  moveSpeed: 20
+  timeAmount: 1.5
