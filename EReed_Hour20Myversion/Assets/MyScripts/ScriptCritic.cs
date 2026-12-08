@@ -14,4 +14,6 @@ What parts of the game are fun?
 What parts of the game are tedious?
     The tedious part of the game was avoiding the obstacles because 
     they appeared frequently and required constant attention.
+(I also got my road texture from the assest store. The name of it was called Kajaman's Roads.
+Along with the triangle I got from the assest store, it was called 3D Cartoon Road Warning Signs.)
 */
