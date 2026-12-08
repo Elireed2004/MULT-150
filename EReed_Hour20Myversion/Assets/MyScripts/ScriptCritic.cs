@@ -12,5 +12,6 @@ What parts of the game are fun?
     obsticals. But at the same time seeing the grpund move was super cool,
     because it made it feel like I was actually running forward. 
 What parts of the game are tedious?
-    The tedious part of the game was avoiding the obstacles because they appeared frequently and required constant attention.
+    The tedious part of the game was avoiding the obstacles because 
+    they appeared frequently and required constant attention.
 */
